@@ -231,7 +231,7 @@
           result = {
             phase: 'hour',
             text: formatMMSS(remaining),
-            status: 'Volgend uur: ' + pad(new Date(nextHour).getHours()) + ':00',
+            status: '',
             urgent: remaining <= 5 * 60 * 1000,
             beepKey: null,
           };
